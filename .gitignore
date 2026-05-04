@@ -5,3 +5,4 @@ secrets.toml
 .env
 *.pem
 *.key
+.DS_Store
