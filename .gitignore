@@ -1,0 +1,7 @@
+site/
+.obsidian/
+*.log
+secrets.toml
+.env
+*.pem
+*.key
